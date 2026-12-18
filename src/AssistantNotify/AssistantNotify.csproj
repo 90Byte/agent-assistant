@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- assistant-notify: the command-line client that agents and hooks call. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>assistant-notify</AssemblyName>
+    <RootNamespace>AssistantNotify</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <!-- Hooks run this on every tool call: keep startup fast and the binary small. -->
+    <TieredPGO>true</TieredPGO>
+    <IsTrimmable>true</IsTrimmable>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="AgentAssistant.Tests" />
+  </ItemGroup>
+</Project>

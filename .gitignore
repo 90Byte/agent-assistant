@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+TestResults/
+*.user
+.vs/
+.idea/
+
+# Microsoft Agent character files belong to their owners: never commit them.
+*.acs
+*.ACS

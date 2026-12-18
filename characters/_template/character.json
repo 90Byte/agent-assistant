@@ -1,0 +1,24 @@
+{
+  // Template for a custom character pack.
+  // Copy this folder to characters/<name>/ in the settings folder (or in the repository), add your images,
+  // and pick it from the tray menu > Character. Folders whose name starts with "_" are not listed.
+  // A pack named "clipper" replaces the built-in Clipper (useful for your own sprites).
+
+  "name": "My Character",
+  "width": 124,     // size of one frame in pixels; required when using "sheet"
+  "height": 93,
+  "scale": 1.0,     // the pack's own scale (multiplied by the app's size setting)
+
+  // Option 1) sprite sheet: give frames as [x, y] coordinates
+  // "sheet": "map.png",
+
+  "states": {
+    // Required: the resting state
+    "idle":  { "frames": ["idle1.png", "idle2.png"], "fps": 2, "loop": true },
+    // When a notification arrives. Falls back to idle
+    "alert": { "frames": ["alert1.png", "alert2.png", "alert3.png"], "fps": 8, "loop": true }
+
+    // Sprite sheet example:
+    // "alert": { "frames": [[0, 0], [124, 0], [248, 0]], "fps": 10, "loop": false, "then": "idle" }
+  }
+}
